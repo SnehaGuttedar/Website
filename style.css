@@ -19,6 +19,87 @@ body{
    background: linear-gradient(135deg, #e6fffa, #f7f7f7);
    /* background-color: #83c5be; */
 }
+
+ #home .photo-aside {
+  width: 100%;
+  height: auto;
+}
+#home .photo-aside img {
+  width: 100%;
+  height: auto;
+  max-height: 420px;
+  object-fit: cover;
+  border-radius: 20px;
+}
+
+@media (max-width: 768px) {
+
+  #home {
+    display: flex !important;
+    flex-direction: column;
+    padding: 90px 20px;
+    text-align: center;
+  }
+
+  .photo-aside {
+    display: block !important;
+    width: 100%;
+    margin-top: 20px;
+  }
+
+  .photo-aside img {
+    display: block;
+    width: 100%;
+    height: auto;
+    max-height: 420px;
+  }
+}
+/* ..................................................... */
+@media (max-width: 768px) {
+
+  #home {
+    display: flex;
+    flex-direction: column;
+    padding: 100px 20px;
+    text-align: center;
+  }
+
+  .home-text {
+    max-width: 100%;
+  }
+
+  #home .photo-aside {
+    width: 100%;
+    height: auto;
+    margin-top: 30px;
+  }
+
+  #home .photo-aside img {
+    width: 100%;
+    height: auto;
+    border-radius: 20px;
+    object-fit: cover;
+  }
+
+  .navbar {
+    padding: 12px 20px;
+  }
+
+  .navbar ul {
+    flex-wrap: wrap;
+    justify-content: center;
+    gap: 12px;
+  }
+
+  .home h1 {
+    font-size: 28px;
+  }
+
+  .home p {
+    font-size: 16px;
+  }
+}
+
 @media (max-width: 900px) {
   .home {
   display: grid;
@@ -31,18 +112,6 @@ body{
     display: none;
   }
 }
-
-/* .home {
-  max-width: 62%;
-} */
-
-/* .home {
-  background: linear-gradient(135deg, #fdfbfb, #ebedee);
-} */
- /* .home{
-    background: linear-gradient(135deg, #f8fafc, #eef2ff, #e0f2fe);
-
- } */
 
 
 body {
@@ -478,19 +547,6 @@ footer {
   border-bottom-left-radius: 40px;
 }
 
-
-
-
-/* ASIDE PHOTO FULL WIDTH */
-/* .photo-aside {
-  position: fixed;
-  top: 70px;              /*below navbar*/
-  /* right: 0;
-  width: 38%;            /* more width*/
-  /* height: calc(100vh - 70px);
-  overflow: hidden;
-  z-index: -1; */ 
-/* }  */
 
 /* Image styling */
 .photo-aside img {
