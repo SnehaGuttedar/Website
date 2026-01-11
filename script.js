@@ -2,6 +2,7 @@ const roles = [
   "Full Stack Developer",
   "Java & React Developer",
   "Problem Solver",
+  "ETHICAL HACKER",
   "Highly disciplined and Consistent girl"
 ];
 
